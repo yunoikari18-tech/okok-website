@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Envelope + Letter (Open/Close on Click)</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+</body>
+    <div class="container">
+        <div class="envelope-wrapper">
+            <div class="envelope">
+                <div class="letter">
+                    <div class="text">
+                        <strong>Dear Gia.</strong>
+                        <p>
+                            Hi, mahal ko. I just want to say na sobrang lucky ko because nabigyan ako ng chance na mahalin ka. There’s still a part of me na natatakot kasi ayoko mawala kung ano meron tayo noon at ngayon. But for you, mag ririsk ako kahit ano mangyari. You are worth the risk, Gia. I want to be with you forever.
+                            I know na hindi tayo perfect, pero I want you to know na I will always be here for you. I will always support you in everything that you do. I will always be your number one fan. I will always love you no matter what. Gia. I want to be with you forever, lagi akong sure pag dating sa’yo. I really want to ask u already if I can be your suitor haha. Ik I told u na I don’t want to court you sa chat so itong way nalang ginawa ko since we still can’t see each other pa. Don’t worry, I will respect kung ano man answer/decision mo. So, may I court you, Gia?
+                    </div>
+                </div>
+            </div>
+            <div class="heart"></div>
+        </div>
+    </div>
+    <script>
+        const envelope = document.querySelector('.envelope-wrapper');
+        envelope.addEventListener('click', () => {
+            envelope.classList.toggle('flap');
+        });
+    </script>
+</body>
+</html>
